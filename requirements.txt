@@ -1,0 +1,12 @@
+# Core Gemini AI
+google-genai
+
+# Voice Input (Speech-to-Text)
+SpeechRecognition
+PyAudio
+
+# Voice Output (Text-to-Speech)
+pyttsx3
+
+# Utilities and Environment
+python-dotenv
